@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="rutin-bg" x1="48" y1="32" x2="464" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="55%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#4338CA" />
+    </linearGradient>
+    <radialGradient id="rutin-glow" cx="28%" cy="18%" r="72%">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="rutin-accent" x1="226" y1="300" x2="394" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#A7F3D0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded squircle emblem -->
+  <rect width="512" height="512" rx="120" fill="url(#rutin-bg)" />
+  <rect width="512" height="512" rx="120" fill="url(#rutin-glow)" />
+  <rect x="14" y="14" width="484" height="484" rx="108" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="4" />
+
+  <!-- Subtle daily-rhythm progress arc -->
+  <path
+    d="M112 316 A158 158 0 0 1 256 98"
+    stroke="#FFFFFF"
+    stroke-opacity="0.2"
+    stroke-width="18"
+    stroke-linecap="round"
+  />
+
+  <!-- Geometric R monogram stem & rounded bowl -->
+  <path
+    d="M164 368 V154 C164 139.64 175.64 128 190 128 H274 C326 128 364 162 364 210 C364 252 334 282 288 292 L222 292"
+    stroke="#FFFFFF"
+    stroke-width="48"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Ascending checkmark / momentum leg symbolizing completed daily routines -->
+  <path
+    d="M236 292 L292 358 L386 232"
+    stroke="url(#rutin-accent)"
+    stroke-width="44"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

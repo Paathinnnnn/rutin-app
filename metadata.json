@@ -1,0 +1,6 @@
+{
+  "name": "RUTIN — Daily Life Organizer",
+  "description": "Aplikasi pengelola aktivitas harian, jadwal, kebiasaan, catatan pribadi, dan statistik produktivitas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
