@@ -30,7 +30,7 @@ export class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBoundarySt
 
   private handleGoHome = () => {
     this.setState({ hasError: false });
-    window.location.assign('/');
+    window.location.assign(import.meta.env.BASE_URL);
   };
 
   public render(): ReactNode {

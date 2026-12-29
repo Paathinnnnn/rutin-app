@@ -30,4 +30,6 @@ export const router = createBrowserRouter([
   { path: '/login', element: <LoginPage /> },
   { path: '/register', element: <RegisterPage /> },
   { path: '*', element: <NotFoundPage /> },
-]);
+], {
+  basename: import.meta.env.BASE_URL,
+});

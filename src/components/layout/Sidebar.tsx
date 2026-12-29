@@ -28,7 +28,7 @@ export function BrandMark({ size = 'md' }: BrandMarkProps) {
   return (
     <div className="flex items-center gap-3">
       <img
-        src="/icon.svg?v=2"
+        src={`${import.meta.env.BASE_URL}icon.svg?v=2`}
         alt=""
         width={size === 'lg' ? 44 : 32}
         height={size === 'lg' ? 44 : 32}

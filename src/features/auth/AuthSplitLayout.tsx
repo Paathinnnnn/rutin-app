@@ -81,7 +81,7 @@ export function AuthSplitLayout({
             className="inline-flex items-center gap-3 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
             <img
-              src="/icon.svg?v=2"
+              src={`${import.meta.env.BASE_URL}icon.svg?v=2`}
               alt=""
               width={38}
               height={38}
